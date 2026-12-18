@@ -22,10 +22,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build APK
-        run: gradle assembleDebug
+        run: gradle -p VISION-X assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: VISION-X-APK
-          path: app/build/outputs/apk/debug/*.apk
+          path: VISION-X/app/build/outputs/apk/debug/*.apk
